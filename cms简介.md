@@ -1,5 +1,3 @@
-# WIKI
-
 ## 简介
 
 cloud-media-sync（**CMS**）--- 云端媒体库同步工具
